@@ -12,7 +12,7 @@ I build web and mobile apps end to end — from database design to deployed UI �
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **Django Fitness App** | Workout tracker with exercise logging (sets/reps/weight), progress dashboard, BMI profile, and CSV/JSON import & export | Django · Python · PostgreSQL (Neon) · Bootstrap | [Live](https://django-fitness-app-nine.vercel.app) · [Code](https://github.com/ibtisamchughtai/Django-Fitness-App) |
-| **HomeLynk** | Animated marketing site for a home-services company | React · TypeScript · Vite · Tailwind v4 · Motion | [Live](https://homelynk-wheat.vercel.app) · [Code](https://github.com/ibtisamchughtai/homelynk) |
+| **HomeLynk** | Animated marketing site for a home-services company | React · TypeScript · Vite · Tailwind v4 · Motion | [Live](www.thehomelynk.com) · [Code](https://github.com/ibtisamchughtai/homelynk) |
 | **Movie Review System** | Full-stack movie review app with search, 1–5 star ratings, comments, role-based admin dashboard, and BCrypt auth | Java · Spring Boot · Spring Security · MySQL · Thymeleaf | [Code](https://github.com/ibtisamchughtai/MovieReviewSystem) |
 | **Contact Manager** | React Native contacts app with full CRUD, images, and device integration | React Native · JavaScript | [Code](https://github.com/ibtisamchughtai/ContactManagerApp) |
 
